@@ -54,11 +54,6 @@
                        style="width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 14px;">
             </div>
 
-            <div>
-                <p>Email : admin@gunungsindur.desa.id</p>
-                <p>password : admin12345</p>
-            </div>
-
             <button type="submit"
                     style="width: 100%; padding: 11px; border: none; border-radius: 10px; background: #047857; color: #ffffff; font-size: 14px; font-weight: 600; cursor: pointer;">
                 Masuk ke Dashboard
