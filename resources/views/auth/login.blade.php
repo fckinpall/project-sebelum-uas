@@ -58,6 +58,9 @@
                     style="width: 100%; padding: 11px; border: none; border-radius: 10px; background: #047857; color: #ffffff; font-size: 14px; font-weight: 600; cursor: pointer;">
                 Masuk ke Dashboard
             </button>
+
+            <p>admin@gunungsindur.desa.id</p>
+            <p>admin12345</p>
         </form>
 
         <div style="margin-top: 18px; text-align: center;">
